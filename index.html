@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SecureTalk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'dark-bg': '#121212',
+              'dark-surface': '#1e1e1e',
+              'dark-primary': '#2a2a2a',
+              'dark-secondary': '#3c3c3c',
+              'primary-accent': '#00a884',
+              'secondary-accent': '#005c4b',
+              'text-light': '#e1e1e1',
+              'text-dark': '#8696a0',
+              'incoming-bubble': '#2a2a2a',
+              'outgoing-bubble': '#005c4b',
+            }
+          }
+        }
+      }
+    </script>
+    <script>
+      // --- DEPLOYMENT CONFIGURATION ---
+      // In a real deployment, this object must be populated with your actual
+      // Firebase configuration values by your CI/CD pipeline or server.
+      // DO NOT COMMIT YOUR REAL KEYS TO VERSION CONTROL.
+      window.APP_CONFIG = {
+        FIREBASE_API_KEY: "AIzaSyAeJaZw4KNu1T9L4DBU5vsgQGOqbGt_-7k",
+        FIREBASE_AUTH_DOMAIN: "talk-643ad.firebaseapp.com",
+        FIREBASE_PROJECT_ID: "talk-643ad",
+        FIREBASE_STORAGE_BUCKET: "gs://talk-643ad.firebasestorage.app",
+        FIREBASE_MESSAGING_SENDER_ID: "11161857117",
+        FIREBASE_APP_ID: "1:11161857117:web:324567fa5a2ee128cf71b4",
+        FIREBASE_MEASUREMENT_ID: "G-FKM4S001RH"
+      };
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.4.0/",
+    "uuid": "https://aistudiocdn.com/uuid@^13.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-dark-bg">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

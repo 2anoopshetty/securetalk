@@ -1,0 +1,5 @@
+{
+  "name": "SecureTalk",
+  "description": "A modern, secure text messaging web application that supports text, image, and audio file transfers, with options for Google Authentication and Email OTP login.",
+  "requestFramePermissions": []
+}
